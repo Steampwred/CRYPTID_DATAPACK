@@ -42,6 +42,9 @@ bossbar set minecraft:cryptid.root players @a[tag=boss.fight.1]
 
 
 execute unless entity @e[tag=boss.core3, type=zombie, sort=nearest, limit=1] run function cryptid:boss/action/boss/die
-execute store result bossbar cryptid.root value run data get entity @e[tag=boss.core3, type=zombie, sort=nearest, limit=1] Health 1.0
+
+execute store result score @s[tag=boss.core2] cryptid.boss.hp run data get entity @e[tag=boss.core3, type=zombie, sort=nearest, limit=1] Health 1.0
+execute store result bossbar cryptid.root value run scoreboard players get @s cryptid.boss.hp
+
 execute if entity @e[tag=boss.core3, type=zombie, sort=nearest, limit=1, nbt={HurtTime:8s}] run playsound minecraft:entity.iron_golem.death ambient @a ~ ~ ~ 1 0.1
 execute if entity @e[tag=boss.core3, type=zombie, sort=nearest, limit=1, nbt={HurtTime:8s}] run particle minecraft:gust ~ ~ ~ 3 3 3 0.1 30

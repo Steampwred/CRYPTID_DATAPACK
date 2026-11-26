@@ -15,3 +15,6 @@ tp @e[tag=boss.core3] 0 58 0
 scoreboard players set @s cryptid.boss.musictime 0
 scoreboard players set @s cryptid.boss.10 20
 scoreboard players set @s cryptid.bosstime 0
+
+## heal
+effect give @n[tag=boss.core3] instant_damage 1 4

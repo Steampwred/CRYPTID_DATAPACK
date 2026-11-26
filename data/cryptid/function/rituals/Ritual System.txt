@@ -106,13 +106,11 @@ Compromise for current datapack version
 
   TOOOO DOOOOOOOOO for full realse
 Finish athame
-    - model
+    - fix texture hole
 
 Fix cryptid items
- - unified descriptions
+ - 9/10 unified descriptions
  
-
-Corrupted mobs
 
 
 rituals 
@@ -122,10 +120,9 @@ rituals
 Declutter system?
 - remove any multiple day old markers and despawns trapped hostile cryptids
 
-Elder tree ?
-- long term corruption spawner removble by axe.
+Soma biome
 - soma maybe more cryptid spawns or no despawns within the soma biome
-- slight event percetage increas on feshy blocks?
+
 
 
 Check Head peeper
@@ -140,11 +137,26 @@ Structures
 
 Dream
 - finish it visuals
-- incorperate into events more
+
+
+Text Translation
+- Proof read new eng translation for any errors from original
+- Solidify distinct names for speaking entities cause loorrreee and consistancy
+    Characters
+    Operator: distributer of the cursed cryptid client, and one who give tutorial, along with hints etc. the helpful messages
+
+    ******: da root of evil
+
+    log book guy: turns into the crawler, who has a entry about rituals
+
+    Tape guy: got eaten by harrow, also the one that made the athame
+
+    glitch guy: "you invaded our sanctuary"
 
 
 
-
-LOREEEE
-
-log book guy turns into the crawler, who has a entry about rituals 
+Boss
+- Redo/finish Phases
+- Easy and Hard varient of each attack
+- stop Events in boss fight
+- put something on screen for boss kill anything but jump cut

@@ -22,6 +22,7 @@ scoreboard objectives add cryptid.randomeventcap dummy
 scoreboard objectives add cryptid.totalplayers dummy
 scoreboard objectives add cryptid.event.random dummy
 scoreboard objectives add cryptid.bosstime dummy
+scoreboard objectives add cryptid.boss.hp dummy
 scoreboard objectives add pinhead.state dummy
 scoreboard objectives add cryptid.boss.musictime dummy
 scoreboard objectives add cryptid.boss.10 dummy
