@@ -53,7 +53,7 @@ execute if score @s boss.orbspawner matches 1.. run function cryptid:boss/action
 execute if score @s cryptid.bosstime matches 3000.. run scoreboard players set @s cryptid.bosstime 0
 
 ## Neuter boss debug 
-return fail
+#return fail
 
 
 execute if score @s[tag=!phase2] cryptid.bosstime matches 0..1000 run function cryptid:boss/tick/bossmain/phasea1

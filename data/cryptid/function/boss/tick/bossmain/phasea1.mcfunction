@@ -27,7 +27,7 @@ execute if score @s cryptid.bosstime matches 180 run function cryptid:boss/actio
 execute if score @s cryptid.bosstime matches 260 run function cryptid:boss/action/boss/circlesword
 
 
-execute if score @s cryptid.bosstime matches 2 run function cryptid:boss/action/boss/tweakrings
+
 
 return fail
 

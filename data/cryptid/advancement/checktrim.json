@@ -1,0 +1,82 @@
+{
+  "criteria": {
+    "damage": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:any_of",
+            "terms": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "equipment": {
+                    "head": {
+                      "predicates": {
+                        "minecraft:trim": {
+                          "pattern": "cryptid:occult"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "equipment": {
+                    "chest": {
+                      "predicates": {
+                        "minecraft:trim": {
+                          "pattern": "cryptid:occult"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "equipment": {
+                    "legs": {
+                      "predicates": {
+                        "minecraft:trim": {
+                          "pattern": "cryptid:occult"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "equipment": {
+                    "feet": {
+                      "predicates": {
+                        "minecraft:trim": {
+                          "pattern": "cryptid:occult"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+              
+            ]
+
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "cryptid:action/runes"
+  },
+  "sends_telemetry_event": true
+}
