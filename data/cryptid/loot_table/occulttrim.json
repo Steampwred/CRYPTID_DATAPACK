@@ -1,0 +1,22 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:repeating_command_block",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_name": "{\"translate\":\"cryptid.item.ocultrune.name\",\"italic\":false,\"color\":\"red\"}",
+                "minecraft:custom_model_data": 1307
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -140,7 +140,7 @@ Dream
 
 
 Text Translation
-- Proof read new eng translation for any errors from original
+- Proof read new eng translation for any errors from original (unchecked from spawneldertree down)
 - Solidify distinct names for speaking entities cause loorrreee and consistancy
     Characters
     Operator: distributer of the cursed cryptid client, and one who give tutorial, along with hints etc. the helpful messages
