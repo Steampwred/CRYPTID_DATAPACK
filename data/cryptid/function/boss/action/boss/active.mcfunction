@@ -3,7 +3,8 @@ scoreboard players add @s cryptid.bosstime 1
 
 ##add active
 tag @a[distance=0..50,tag=!bosscooldown] add boss.fight.1
-
+execute as @a if score @s cryptid.truedamage.immunity matches -2147483648..2147483647 run scoreboard players remove @s cryptid.truedamage.immunity 1
+execute as @a[scores={cryptid.truedamage.immunity=..0}] run scoreboard players reset @s cryptid.truedamage.immunity
 
 ##unactive
 execute unless entity @a[tag=boss.fight.1] run tag @s remove active
@@ -12,8 +13,8 @@ execute unless entity @a[tag=boss.fight.1] run tag @s remove active
 ##tp lost players back
 
 
-execute as @a[tag=boss.fight.1, distance=40..] at @s run function cryptid:action/player/tpboss
-tp @a[tag=boss.fight.1, distance=40..] ~ ~ ~
+execute at @s positioned ~ ~10 ~ as @a[tag=boss.fight.1, distance=43..] run function cryptid:action/player/tpboss
+
 
 
 

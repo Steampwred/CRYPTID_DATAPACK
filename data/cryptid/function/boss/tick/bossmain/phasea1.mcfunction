@@ -8,6 +8,29 @@ execute if entity @a[distance=38..60] if score @s cryptid.boss.10 matches 20 run
 
 ##timeLINE
 
+
+execute if score @s cryptid.bosstime matches 2 run function cryptid:boss/action/boss/tweakrings
+
+
+execute if score @s cryptid.bosstime matches 10 run function cryptid:boss/action/boss/spawnswordsonplayer
+
+
+execute if score @s cryptid.bosstime matches 50 run execute if score @s cryptid.bosstime matches 5 run function cryptid:boss/action/boss/spawn10orbs
+
+
+execute if score @s cryptid.bosstime matches 120 run execute if score @s cryptid.bosstime matches 540 run execute as @a[distance=0..50, limit=2] at @s run function cryptid:boss/action/boss/spawnswordsonplayer2
+
+
+execute if score @s cryptid.bosstime matches 180 run function cryptid:boss/action/boss/spawnswordsonplayer
+
+
+execute if score @s cryptid.bosstime matches 260 run function cryptid:boss/action/boss/circlesword
+
+
+
+
+return fail
+
 execute if score @s cryptid.bosstime matches 4 run function cryptid:boss/action/boss/spawn4pillars
 execute if score @s cryptid.bosstime matches 5 run function cryptid:boss/action/boss/spawn10orbs
 execute if score @s cryptid.bosstime matches 10 run function cryptid:boss/action/boss/spawncirclesword

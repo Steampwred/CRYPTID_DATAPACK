@@ -8,9 +8,9 @@ scoreboard players set @s cryptid.shotgun.cooldown 80
 
 
 stopsound @p ambient minecraft:cryptid.shotfire
-attribute @p minecraft:generic.knockback_resistance base set 0.1
+
 execute as @p[tag=!boss.fight.1] anchored eyes run damage @s 2 cryptid:bleedout by @s
-attribute @p minecraft:generic.knockback_resistance base set 0
+
 
 
 tag @s add shootingun

@@ -9,6 +9,7 @@ scoreboard objectives add cryptid.handitem dummy
 scoreboard objectives add cryptid.world.fury dummy
 scoreboard objectives add cryptid.world.furyrate dummy
 scoreboard objectives add cryptid.world.furymessage dummy
+scoreboard objectives add cryptid.runecount dummy
 ##individual player ID
 scoreboard objectives add cryptid.player.id dummy
 
@@ -22,11 +23,13 @@ scoreboard objectives add cryptid.randomeventcap dummy
 scoreboard objectives add cryptid.totalplayers dummy
 scoreboard objectives add cryptid.event.random dummy
 scoreboard objectives add cryptid.bosstime dummy
+scoreboard objectives add cryptid.boss.hp dummy
 scoreboard objectives add pinhead.state dummy
 scoreboard objectives add cryptid.boss.musictime dummy
 scoreboard objectives add cryptid.boss.10 dummy
 scoreboard objectives add cryptid.squareswordtimer dummy
 scoreboard objectives add cryptid.pillartimer dummy
+scoreboard objectives add cryptid.truedamage.immunity dummy
 ####################PRIUMERS
 scoreboard objectives add primer.coal minecraft.mined:minecraft.coal_ore
 scoreboard objectives add cryptid.lookcounter dummy
