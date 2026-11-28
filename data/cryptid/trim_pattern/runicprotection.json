@@ -1,0 +1,7 @@
+{
+  "asset_id": "minecraft:runicprotection",
+  "description": {
+    "translate": "trim_pattern.cryptid.runicprotection"
+  },
+  "template_item": "minecraft:repeating_command_block"
+}

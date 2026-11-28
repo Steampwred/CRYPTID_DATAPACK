@@ -1,7 +1,0 @@
-{
-  "asset_id": "example_trim",
-  "description": {
-    "translate": "trim_pattern.cryptid.occultprotection"
-  },
-  "template_item": "minecraft:repeating_command_block"
-}

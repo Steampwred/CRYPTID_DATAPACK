@@ -15,7 +15,7 @@
                     "head": {
                       "predicates": {
                         "minecraft:trim": {
-                          "pattern": "cryptid:occult"
+                          "pattern": "cryptid:runicprotection"
                         }
                       }
                     }
@@ -30,7 +30,7 @@
                     "chest": {
                       "predicates": {
                         "minecraft:trim": {
-                          "pattern": "cryptid:occult"
+                          "pattern": "cryptid:runicprotection"
                         }
                       }
                     }
@@ -45,7 +45,7 @@
                     "legs": {
                       "predicates": {
                         "minecraft:trim": {
-                          "pattern": "cryptid:occult"
+                          "pattern": "cryptid:runicprotection"
                         }
                       }
                     }
@@ -60,7 +60,7 @@
                     "feet": {
                       "predicates": {
                         "minecraft:trim": {
-                          "pattern": "cryptid:occult"
+                          "pattern": "cryptid:runicprotection"
                         }
                       }
                     }
